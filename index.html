@@ -1,0 +1,17 @@
+import { initializeApp } from "firebase/app";
+import { getDatabase } from "firebase/database";
+
+// 請至 Firebase 主控台複製您完整的 Firebase 設定，並確保包含您的 databaseURL
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "project-5299102628934345297.firebaseapp.com",
+  projectId: "project-5299102628934345297",
+  databaseURL: "https://project-5299102628934345297-default-rtdb.asia-southeast1.firebasedatabase.app/",
+  storageBucket: "project-5299102628934345297.appspot.com",
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId: "YOUR_APP_ID"
+};
+
+// 初始化 Firebase 與 Realtime Database
+const app = initializeApp(firebaseConfig);
+const database = getDatabase(app);
